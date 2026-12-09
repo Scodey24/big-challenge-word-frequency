@@ -19,9 +19,11 @@ struct Kelompok {
 extern struct Kelompok kelompok[JUMLAH_HURUF];
 
 int baca_file(char nama_file[]);
-void proses_baris(char baris[]);
+int proses_baris(char baris[]);
 void bersihkan_teks(char teks[]);
-void hitung_frekuensi(char teks[]);
-void inisialisasi_kelompok(void);
+int hitung_frekuensi(char teks[]);
+int inisialisasi_kelompok(void);
+void urutkan_kelompok(void);
+void bebaskan_kelompok(void);
 
 #endif
