@@ -1,0 +1,10 @@
+build/
+/program
+*.o
+*.d
+
+*.bin
+
+.DS_Store
+
+.vscode/

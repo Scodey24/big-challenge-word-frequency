@@ -5,7 +5,7 @@
 
 struct Kelompok kelompok[JUMLAH_HURUF];
 
-int inisialisasi_kelompok() {
+int inisialisasi_kelompok(void) {
     int i;
 
     for (i = 0; i < JUMLAH_HURUF; i++) {
