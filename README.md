@@ -150,7 +150,7 @@ Data diurutkan **sebelum** ditulis ke file biner, sehingga isi file sudah teruru
 
 Saat dibaca kembali, tiap kata diberi karakter null di akhir.
 
-## Aturan Urutan (dikonfirmasi dosen)
+## Aturan Urutan
 
 1. Frekuensi terbesar ke terkecil.
 2. Jika frekuensi sama, alfabetis (misalnya `aceh` sebelum `alamat`).
@@ -160,15 +160,14 @@ Saat dibaca kembali, tiap kata diberi karakter null di akhir.
 
 | Skenario | Hasil |
 |---|---|
-| File kecil buatan sendiri (tag, tanda baca, angka, kata pendek) | Sesuai: isi `<url>` dan `<title>` diabaikan, tanda baca dan angka dibuang, kata kurang dari 4 huruf tidak masuk, urutan benar |
 | `Data-25K.txt`: total kata unik | 64216 |
 | `Data-25K.txt`: ukuran file biner | sekitar 1003 KB |
-| `Data-25K.txt`: waktu proses | 3 detik |
+| `Data-25K.txt`: waktu proses | 5-7 detik |
 | Input n tidak valid (0, 21, huruf) | Ditolak dan diminta ulang |
 | Menu 2 atau 3 sebelum menu 1 | Menyimpan biner otomatis |
 | Kata tidak ditemukan | Pesan "tidak ada" |
 
 ## Catatan
 
-- Video presentasi: []
-- Laporan lengkap: [\[LAPORAN PENYELESAIAN PROJECT BIG CHALLENGE\]](https://docs.google.com/document/d/1aF5_FOO-ZZVwD0iY01EClZ5Ju1-i7QYDu8qZ1FfmcdA/edit?usp=sharing)
+- Video presentasi: [\[VIDEO PRESENTASI\]](https://youtu.be/lw41Wqh7yR0?si=bGn9wpJj8vMzh_T0)
+- Laporan lengkap: [\[LAPORAN PENYELESAIAN\]](https://docs.google.com/document/d/1aF5_FOO-ZZVwD0iY01EClZ5Ju1-i7QYDu8qZ1FfmcdA/edit?usp=sharing)
