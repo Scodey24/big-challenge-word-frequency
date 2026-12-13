@@ -29,7 +29,6 @@ int simpan_biner(const char nama_file[])
         for (j = 0; j < kelompok[i].jumlah; j++) {
             k = &kelompok[i].daftar[j];
             fwrite(&k->panjang, sizeof(int), 1, f);
-            /* tulis ISI kata, bukan alamat pointer teks */
             fwrite(k->teks, sizeof(char), k->panjang, f);
             fwrite(&k->frekuensi, sizeof(int), 1, f);
         }
